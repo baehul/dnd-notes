@@ -29,6 +29,7 @@ aliases:
 - People:
 	- [[Mithbarakaz]]
 	- [[Luwei]]
+	- The Six-Eyed Tentacle of the Deep Icy Waters
 - HQ:
 	- Unknown
 - Buzzwords:
@@ -67,3 +68,6 @@ Operating as the coalition's primary resource engine, the Ancient Ones selective
 
 The Ancient Ones also serve as the key patron for the [[Cult of the Goddess Whose Name Is Night]]. They supply [[Cult of the Goddess Whose Name Is Night|the Cult]]'s researchers with rare reagents, lost spell scrolls, and archaic materials necessary for research and engineering. [[Cult of the Goddess Whose Name Is Night|The Cult]] is regarded with patronizing tolerance - useful as logistical proxies who handle the mundane details of the war, though the Ancients frequently scoff at [[Cult of the Goddess Whose Name Is Night|the Cult]]'s "discoveries" as knowledge that they have possessed for millennia.
 
+%%
+Among the Ancient Ones is the Six-Eyed Tentacle of the Deep Icy Waters, the oldest known aboleth of the western oceans. Old magic binds it to grant any boon within its power to whoever pays the right price, in gold or in service. It is not the Eldest.
+%%

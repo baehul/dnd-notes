@@ -7,36 +7,36 @@ tags:
 DM-only digest of where the campaign stands. Read this before stating anyone's identity, status, location or what the party knows. Updated after every session recap. Detail lives in [[Threads]] and the Session Notes; this file only says what is true NOW.
 
 ## Cycle
-- Played: Session 32
+- Played: Session 33
 - [x] 1 Recap written
 - [x] 2 Trackers updated (Threads, Current State, scorecard line)
 - [x] 3 Stale pages reviewed
 - [x] 4 Arc and thread report
-- [x] 5 Prep for Session 33 compiled
-- Notes: whole-vault page catch-up done 2026-11-16; minor-arc and adventure charters reconciled 2026-11-16 (both still draft, awaiting the DM)
+- [x] 5 Prep for Session 34 compiled
+- Notes: S34 prep final 2026-11-23. Hidden-block updates (Mithbarakaz, Ancient Ones, Sendryr Ogami, Luwei) and the no-single-Mole ruling done 2026-11-23. Owed: Lair Shop Ettercap rumour still points to the Jade Fragment.
 
-## As of Session 32
-- **Where the party is:** On the Jade Fragment, Luwei's island (S32). The Lair island fused with it at the end of S31; the party walked in on foot (S31, S32). They are leaving the village of tenders in the fog (S32).
-- **How the session ended:** The party left the village without an audience with Luwei, carrying a rat-laden stick. An elder gave Collin a gold-green glowing hair that tugs his closed fist in one direction like a compass (I-017). Alexandra is missing since the ambush. The S32 DM block is empty.
-- **Major arc / minor arc:** Arc 2, The Terramancers' Bargain (in progress). Minor arc: The Whisper and the Deep (draft, reconciled through S32). Adventure: The Jade Fragment (draft charter; S32 was its first session; the S30 to S31 voyage was downtime). Milestone now live: Luwei's terms land (T-001).
-- **With the party:** the six PCs only. Alexandra is missing (T-005). Left on the Lair island, not mentioned in S32: Sylas (wheelchair, told he cannot leave the island, S31) and Bloos (S30, S31). Lancaster left in S31.
+## As of Session 33
+- **Where the party is:** On the Jade Fragment, Luwei's island, in his grove deep in the fog after the serpent fight (S33). The Lair island fused with it at the end of S31; the party walked in on foot (S31, S32). A clear path through the bamboo opened as Luwei withdrew (S33).
+- **How the session ended:** Collin followed the whispers over the hair through the fog; a grove serpent swallowed Otis and fought the party until Luwei arrived in person and stopped it. The party bowed. Luwei accused them of harming a sacred creature and bringing a human from the Crusade's heart and a weapon, questioned Collin's loyalty (calling him Eobard), told him he may end the arrangement by saying so, and said everyone on the island lives by his protection. He agreed to receive the party at his home, where they may collect the Aurum child after discussing what becomes of her, and said another burden had fallen to him and would not come without a price (as said). The S33 DM block: his House Aurum claim refers to Collin's first quest (T-038); the sinkhole at the island's centre is his nest and home.
+- **Major arc / minor arc:** Arc 2, The Terramancers' Bargain (in progress). Minor arc: The Whisper and the Deep (draft, reconciled through S33). Adventure: The Jade Fragment (draft charter; S32 was its first session, S33 its second; the S30 to S31 voyage was downtime). Milestone now live: Luwei's terms land (T-001); the audience at his home is next.
+- **With the party:** the six PCs only. Alexandra is missing; Luwei's words imply he holds her (T-005). Left on the Lair island, not mentioned in S32: Sylas (wheelchair, told he cannot leave the island, S31) and Bloos (S30, S31). Lancaster left in S31.
 
 ## Player characters
 All six level 7 per their Local Notes crafting references (2026-10-10). Player names are not stated in any recap; see Unclear.
-- **Collin McCambridge** (Trey, per the Luwei and Lord Eobard Aurum pages) — Lord Eobard Lucidean Aurum, heir and ninth-born son of High Baron Magnus Aurum; the party and Alexandra know it (told S28, fact from S30, full name S31); Otis has known since the S19 aside. Rogue 4 / Wizard 3, familiar Jeeves, patron Luwei. Hair and eyes fully gold since S29; magic slowly returning; finished the Marionette's Fang (S31). Holds the glowing hair (I-017). H-001, H-007, T-001, T-003.
+- **Collin McCambridge** (Trey, per the Luwei and Lord Eobard Aurum pages) — Lord Eobard Lucidean Aurum, heir and ninth-born son of High Baron Magnus Aurum; the party and Alexandra know it (told S28, fact from S30, full name S31); Otis has known since the S19 aside. Rogue 4 / Wizard 3, familiar Jeeves, patron Luwei. Hair and eyes fully gold since S29; magic slowly returning; finished the Marionette's Fang (S31). Holds the glowing hair (I-017). In S33 he chose the whispers over the hair, knelt to Luwei, said he could not give an honest answer about his loyalties, and confessed his plan for his abandoned sister. H-001, H-007, T-001, T-003.
 - **Twilight Emberrest** (name in Local Notes: Armaan) — tabaxi cleric (Trickery 7) of the Cult of the Goddess Whose Name Is Night, married to Dawn. Heals and leads the party's talks; tends Sylas; holds the Scroll of Imprisonment (I-005). H-003, H-002 (named Vaxen leader, S15).
 - **Cletus Ironplow** (Sean, per the Magic Item Rarity table) — duergar Armorer artificer 7, Cult-schooled, "the 14th" (S31). Builds the Keystone Lens when an aboleth eye is found (H-005). Cellar experiment (T-035), Sylas's harness (I-015), Pearl of Power (I-011).
-- **Vase the Fragile** (name in Local Notes: Dugan) — Vase Argilla, Fighter 1 / Bard 6; son of sky pirate Captain Clay Argilla (his page); wears the Ring of Restless Revelation (I-012). Keeps the old path; vowed no books from the Library (kept, S29). H-006.
-- **Otis Thulu** (name in Local Notes: Jonny) — goliath Barbarian 7 (World Tree), Blood Horde. Knows Collin's identity since S19 and crushed Luwei's eye (T-002). Grafted his leaf onto a library tree (H-008, I-013). Luwei asked for him by name (T-001).
+- **Vase the Fragile** (name in Local Notes: Dugan) — Vase Argilla, Fighter 1 / Bard 6; son of sky pirate Captain Clay Argilla (his page; told to Luwei as son of Clay Argilla and nephew of Mithbarakaz, S33, DM: true); wears the Ring of Restless Revelation (I-012). Keeps the old path; vowed no books from the Library (kept, S29). H-006.
+- **Otis Thulu** (name in Local Notes: Jonny) — goliath Barbarian 7 (World Tree), Blood Horde. Knows Collin's identity since S19 and crushed Luwei's eye (T-002). Grafted his leaf onto a library tree (H-008, I-013). Luwei asked for him by name (T-001). In S33 he was swallowed by the grove serpent, poisoned to near collapse, and apologised to Luwei for crushing the eye.
 - **Vaxen the Unkillable** (name in Local Notes: Rahul) — orc Champion 7, Blood Horde, the party's named leader (S15, S31). Bears the Restless Blade (I-008, Auntie Dorian's service). H-002, H-004.
 
 ## People
 ### Travelling with the party or living on the Lair
-- **Lady Alexandra Aurum** (page published 2026-11-16) — Collin's sister, Aurum blood placed in the church · MISSING since the S32 ambush; Ozhkaar said a protective spell encases her and the lord would say where (as said) · the party does not know where she is; DM only: nothing recorded beyond that · T-005, I-017. Admitted she was the gnome posing as Mulvin (S31, DM 2026-11-08: true); the whole party knows (DM 2026-11-16).
+- **Lady Alexandra Aurum** (page published 2026-11-16) — Collin's sister, Aurum blood placed in the church · MISSING since the S32 ambush; Ozhkaar said a protective spell encases her and the lord would say where (as said). In S33 Luwei said the party may collect the Aurum child at his home after they discuss what becomes of her (as said); the party understands Luwei holds her · T-005, T-038, I-017. Admitted she was the gnome posing as Mulvin (S31, DM 2026-11-08: true); the whole party knows (DM 2026-11-16).
 - **Professor Sylas Thistlethorn** — gnome historian freed from the shell in S30, awake since S31, wheelchair, cannot feel his legs · on the Lair island · remembers meeting his brother that morning, then nothing (T-031); DM only: planned shop role (T-006).
 - **Bloos** — moth-person, cursed druid, Lair resident (S30) · fixated on the Engine and Sylas's shell; Sylas thinks he is the source of the island's Terramancy (as said, S31) · Characters/Party/Bloos.md.
 ### The Resistance
-- **Luwei, the Whisper in the Reed** — Collin's patron, owner of the Jade Fragment · did not appear in S32 · party knows his name, that the island is his and that he demanded Collin and Otis (S26, S30, S32; DM 2026-11-16) · DM only: Ancient Green Dragon with an unhatched egg; his Whisper Reeds carry every word spoken on the island to him (S31 DM block) · T-001, T-002, T-009.
+- **Luwei, the Whisper in the Reed** — Collin's patron, owner of the Jade Fragment · appeared in person in S33 as a vast moss-covered, antlered eastern-style dragon, stopped the serpent and spoke with the party · party knows his name, that the island is his and that he demanded Collin and Otis (S26, S30, S32, S33; DM 2026-11-16) · public: a green dragon of great age and Collin's patron, as on his page (published DM 2026-11-23); DM only: an unhatched egg; his Whisper Reeds carry every word spoken on the island to him (S31 DM block); the sinkhole at the island's heart is his nest and home (DM 2026-11-23) · T-001, T-002, T-009, T-038.
 - **Ozhkaar** — blinded dragonborn patrol leader who ambushed the party (S32) · alive, on patrol · P-022.
 - **Ribbik** — young kobold tender, serving a couple of months (S32) · told Collin the master is erratic over something that matters deeply and that the party is being tested (as said) · P-022.
 - **Lancaster Slickwhistle** — Resistance top agent · on temporary leave from the Cult of Night (S30); left the party's library in S31, whereabouts unknown · T-009, T-033.
@@ -57,14 +57,14 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - **Winfrey** — Sylas's owl automaton (S31, I-015).
 
 ## Live threads
-- T-001 Luwei's demand — party stands in his village on the Jade Fragment, no audience yet.
-- T-002 The crushed message — Luwei is unhappy about the eye Otis crushed; told to the party in S30.
+- T-001 Luwei's demand — met in person in his grove (S33); he will receive the party at his home to discuss Alexandra's fate; his terms are still to come.
+- T-002 The crushed message — Otis apologised to Luwei in person (S33); Luwei forgives but does not forget.
 - T-003 Collin's true identity — Eobard, known to the party; settled.
 - T-004 The aboleth eye — hard component of the Keystone Lens, not yet found.
-- T-005 Lady Alexandra — missing in the fog (S32).
+- T-005 Lady Alexandra — missing since S32; Luwei says she can be collected at his home after a discussion of her fate (S33).
 - T-006 Sylas — awake, on the Lair island (not with the party on the Jade Fragment); shop role is DM only.
 - T-007 Varius's contract — party chose not to return; he asked for a pause in the war.
-- T-009 Mole within the Resistance — unidentified; Lancaster on leave.
+- T-009 Mole within the Resistance — the party believes in one mole; DM only: there is no single Mole, the rumor is a Crusade operation by Otto Aurum (DM 2026-11-23).
 - T-012 The Terramancers — route is the Keystone Lens with the ring (DM only).
 - T-013 Project Orchestra and the Ostinato Accumulator — Collin wants its purpose.
 - T-014 Ecclesia Solari and House Aurum — Alexandra now says the church did not poison her.
@@ -78,7 +78,8 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - T-033 Lancaster's new base — left in S31.
 - T-034 The donor behind Sylas's research — a rat-folk gentleman via a Golden Sails drop-box.
 - T-035 Cletus's cellar experiment — plants, fungus and glowing crystals.
-- T-036 Collin's visions on the island — only Collin saw the mouths aimed at Otis.
+- T-036 Collin's visions on the island — only Collin saw the mouths aimed at Otis; a serpent then swallowed Otis (S33).
+- T-038 Luwei's House Aurum claim — his claim only; DM only: refers to Collin's first quest and the Sun Spire (S33).
 - H-001 Collin's lost magic — returning; hair and eyes gold.
 - H-002 Vaxen as leader — Vaxen holds it, Twilight accepted (S31).
 - H-003 Twilight and Dawn — unresolved; DM only: hydrosphere.
@@ -92,7 +93,7 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - I-004 Essence of the Mindless — held, unused.
 - I-005 Scroll of Imprisonment — Twilight holds it.
 - I-008 The restless blade — with Vaxen, speaking to him.
-- I-009 Ettercap web — DM only; Ettercap on the Jade Fragment.
+- I-009 Ettercap web — DM only; the Jade Fragment hunt is cut (DM 2026-11-23); source open.
 - I-011 Resonance Crystal sand — party holds dust; needs a pearl.
 - I-012 Ring of Restless Revelation — with Vase.
 - I-013 Otis's green leaf — grafted.
@@ -107,7 +108,7 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - Alexandra is Collin's sister and has been with the party since S29; she is not captive. She is now missing (S32).
 - Sylas is awake and on the Lair island, and was not killed by the stasis; his memory gap is physical per Collin's reading (S31). DM only: the Sylas page's Local Notes version of what he last remembers.
 - Alexandra says she stabbed Sylas and was the gnome posing as Mulvin (S30, S31; DM 2026-11-08: true). Collin and Twilight heard the stabbing (S30); the whole party knows the disguise admission (S31; DM 2026-11-16).
-- Luwei is Collin's patron and the Jade Fragment is his island; the whole party knows him by name (S26, S30, S32; DM 2026-11-16). DM only: he is an Ancient Green Dragon whose reeds hear everything on the island.
+- Luwei is Collin's patron and the Jade Fragment is his island; the whole party knows him by name (S26, S30, S32; DM 2026-11-16) and met him in person in S33 as a vast moss-covered eastern-style dragon. That he is a green dragon is no longer DM-only: it is public on his page, which now publishes (DM 2026-11-23). DM only: his egg; his reeds hear everything on the island; the sinkhole at its heart is his nest and home.
 - The Library of Layers is wrecked, every saved book was left behind (S29). The party did not return to Varius.
 - DM only: the ring is the Lens's first key (I-012, I-014); the compass is out of play (T-028); Dawn is at the hydrosphere (H-003); Varius builds a case against Alexandra (K-002); Luwei knows the party holds the Harmony Engine (T-001).
 - DM only (locked, Major Arcs.md): the Terramancer betrayal and sun-plot are surfaced in Arc 4 only.

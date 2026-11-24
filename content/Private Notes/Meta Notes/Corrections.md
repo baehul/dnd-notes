@@ -69,3 +69,11 @@ Entry format:
 - **The correction:** As Collin told it in Session 30: Cole was his steward, Callum's father, and the man Collin regards as his father figure; Callum and Cole were more family to him than his blood family, and his father killed them both. Recorded as said by Collin.
 - **Canonical source:** [[Session 30 Notes]]; [[Collin McCambridge]]; Threads.md T-003
 - **Scope:** player-character, collin-mccambridge
+
+## C-006: Who holds Mithbarakaz's Ledger
+- **Status:** watch
+- **Occurrences:** 1 (2026-11-23)
+- **The mistake:** In Session 34 prep, the Ledger was planned as something Luwei holds and hands to the party ("a few pages"), and as Luwei's leverage for the aboleth money.
+- **The correction:** Luwei does not have the Ledger. His term is a demand that the party obtain it (Mithbarakaz's own accounts). He hints that the aboleth's favour needs Mithbarakaz's help and an outrageous sum, which may take extra motivation such as blackmail.
+- **Canonical source:** Adventure - The Jade Fragment.md ("a demand for the Ledger"); Threads.md T-017
+- **Scope:** mithbarakaz, luwei, resistance

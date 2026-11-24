@@ -36,4 +36,6 @@ Unlike the isolationists in the Cult, Sendryr cannot abide the suffering of the 
 Sendryr is rarely found sitting still at the [[Monastery of Night]]. She spends much of her time on dangerous "Pilgrimages" across the [[In-Between Isles]].
 
 She travels to the front lines where the [[Blood Horde]] clashes with [[The Crusade]], using her formidable divine magic to heal the wounded regardless of their faction. She spreads the [[Way Of Night (Religion)|Way Of Night]] along the way. 
+
+She has also been quietly building ties with the [[Ancient Ones]]. Her funds paid for [[Dawn]]'s study at the hydrosphere of the Six-Eyed Tentacle of the Deep Icy Waters, buying the aboleth's consent to the work.
 %%
