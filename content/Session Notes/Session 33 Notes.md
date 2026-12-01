@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Session 33:"
+title: "Session 33: Forgive Me, Lord, For I Have Sinned"
 tags:
   - session-notes
 ---

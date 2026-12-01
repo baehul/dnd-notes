@@ -19,7 +19,7 @@ A daughter of [[House Aurum]], known publicly for her station within the
 the faith — the House lends its name to the church, and the church lends its good
 standing back to the House.
 
-After the fall of [[The Library of Layers]], she travelled with the party aboard their island. She is the sister of [[Lord Eobard Aurum]], whom the party knows as [[Collin McCambridge]].
+After the fall of [[The Library of Layers]], she travelled with the party aboard their island. She is the sister of [[Lord Eobard Aurum]], whom the party knows as [[Collin McCambridge]]. She vanished in an ambush on the [[The Jade Fragment|Jade Fragment]]; the party found her held in the sinkhole home of [[Luwei]], who keeps her there as his ward and in his service, and left her in his keeping.
 
 %%
 # Flashcard
@@ -108,7 +108,7 @@ Her order-compulsion (Flashcard, Mannerism) is her attempt to restore the select
 Her belief that the church or Varius was poisoning her rested on: the ash-marking, brazier smoke, the timing of her decline, the gala, and daily prayers.
 
 # Since the Library
-She left the fallen Library with the party and travelled aboard their island, where she and her brother Eobard, who lives as [[Collin McCambridge]], came to know one another again. She vanished during the ambush on the Jade Fragment.
+She left the fallen Library with the party and travelled aboard their island, where she and her brother Eobard, who lives as [[Collin McCambridge]], came to know one another again. She vanished during the ambush on the Jade Fragment, and was found bound in roots in the sinkhole chamber of Luwei, who will help her only if she stays as his ward and serves him. Luwei says her poisoning is far worse than her brother's and that she would not have survived the voyage.
 
 # Portrait
 %%

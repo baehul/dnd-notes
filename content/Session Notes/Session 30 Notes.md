@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Session 30:"
+title: "Session 30: Happy Birthday"
 tags:
   - session-notes
 ---

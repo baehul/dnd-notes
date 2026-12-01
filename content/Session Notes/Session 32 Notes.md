@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Session 32:"
+title: "Session 32: Unwelcome Guests"
 tags:
   - session-notes
 ---

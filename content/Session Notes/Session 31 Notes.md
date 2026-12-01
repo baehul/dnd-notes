@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Session 31:"
+title: "Session 31: Crafting and Communion"
 tags:
   - session-notes
 ---

@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Session 29:"
+title: "Session 29: A Debt Repaid"
 tags:
   - session-notes
 ---

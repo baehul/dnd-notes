@@ -18,7 +18,7 @@ draft: false
 - Enemies: [[The Crusade]]
 - Capabilities: Ancient Green Dragon, can do magic of the mind and control the swamp anywhere on his [[Tectonic Islands|tectonic island]]
 %%
-**Luwei, The Whisper in the Reed**, is a green dragon of great age, a prominent member of the [[Ancient Ones]], and the patron of [[Collin McCambridge]]. %%Luwei is a creature of immense age, cunning, and patience.%%He resides within the [[In-Between Isles]] on a mist-shrouded tectonic island called The Jade Fragment.
+**Luwei, The Whisper in the Reed**, is a green dragon of great age, a prominent member of the [[Ancient Ones]], and the patron of [[Collin McCambridge]]. %%Luwei is a creature of immense age, cunning, and patience.%%He resides within the [[In-Between Isles]] on a mist-shrouded tectonic island called The Jade Fragment. He keeps [[Collin McCambridge]]'s sister, [[Lady Alexandra Aurum]], in his home as his ward and in his service.
 
 %%
 Luwei’s involvement in [[The Resistance]] is driven by a singular, deeply personal obsession: the hatching of his heir.
@@ -35,8 +35,10 @@ Those who have stood before him describe a vast, moss-covered dragon in the mann
 
 Luwei’s domain is a [[Tectonic Islands|Tectonic Island]] about the size of the [[Monastery of Night]], known as **The Jade Fragment**. It is a humid, suffocating expanse of marshland and towering bamboo forests, perpetually covered in thick, magical fog.
 
+At the heart of the island lies a great sinkhole, and in it Luwei makes his home. A staircase is cut into its wall, and a busy hierarchy of his tenders keeps it.
+
 %%
-The island is covered in a unique flora known as Whisper Reeds. These plants share a hive-mind connection with Luwei who can hear every word spoken within the reeds anywhere on the island.
+The island is covered in a unique flora known as Whisper Reeds. These plants share a hive-mind connection with Luwei who can hear every word spoken within the reeds anywhere on the island. Nor does the island bound them: wherever a Whisper Reed takes root, however far from the Jade Fragment, what is spoken near it still reaches him.
 Luwei can mentally command the bamboo and reeds to shift, closing paths or opening new ones. He uses this to separate intruders, leading them into ambushes or trapping them in endless loops until they die of exposure.
 At the heart of the island lies a great sinkhole, and it is Luwei's nest and home.
 %%

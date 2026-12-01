@@ -6,7 +6,7 @@ tags:
 
 **Party:** 6 PCs, level 7, on the Jade Fragment, in Luwei's grove with a path open through the bamboo toward his home. [[Lady Alexandra Aurum|Alexandra]] is in [[Luwei]]'s hands. [[Professor Sylas Thistlethorn|Sylas]] and [[Bloos]] were left on the Lair island (not seen since S31).
 **Shape:** one long audience. The descent into the nest → Collin's trial (questions, testimony) → Luwei's terms as short beats → the Alexandra condition → a farewell or a departure together. The adventure may run into Session 35.
-**Clock:** Operation Green Thunder per K-001 in Threads (the party's count is about half the true one). The Silver Moon ceasefire is "within the month" (K-003).
+**Clock:** Operation Green Thunder (K-001): the party believes about 6 days; the true count is about 13 (DM only). The Silver Moon ceasefire is "within the month" (K-003).
 
 ## 1. Arc fit
 Arc 2 (The Terramancers' Bargain) · minor arc The Whisper and the Deep · adventure The Jade Fragment, its third session.
