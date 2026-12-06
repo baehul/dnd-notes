@@ -13,10 +13,13 @@ Master" as a loose guide, never a straitjacket. Mirror my energy.
    the last played session has no recap yet, tell me and offer to run `/session-summary` first;
    carry on if I say so.
 2. Read `Private Notes/Planning/Current State.md` yourself.
-3. Launch the **Showrunner** for its arc and thread report, and the **Loremaster** for a brief
-   on where the party is and the places, people and factions likely in play (plus a separate
-   "Design Library (advisory)" section of any Prep Rules and Ideas Index entries that fit). Launch
-   both in one message. If I've already told you what the session is about, pass that along.
+3. Launch the **Showrunner** for its arc and thread report (pass along what the session is
+   about if I've said). While it runs, ground yourself: the pages for where the party is and
+   the places, people and factions likely in play, including all established lore tied to those
+   places and their neighbours, even what I didn't ask about (if the Terramancers are active in
+   Strata, they come up whenever Strata is touched). Also any Design Library `Prep Rules.md` and
+   `Ideas Index.md` entries that fit (advisory; tell me when an idea gets used). Launch the
+   **Loremaster** instead only if the ground to cover is wider than you can read comfortably.
 4. Create the working file `Private Notes/Session Prep/Session NN - Prep.md` (DM-only, so write
    it directly) with the frontmatter of the previous prep file and three sections:
    `## Arc fit` (the Showrunner's "This session owes", "Going cold" and "Handoff", trimmed),
@@ -31,11 +34,12 @@ leave both. Unsettled questions go under `## Open`. Before proposing anything, c
 Decided. After a `/clear` or a new sitting, the working file is where we resume.
 
 ## Phase 1 — brainstorm (default; stay here until I say to compile)
-- Develop my half-formed ideas. Point out what's vague or missing, ONE question at a time.
-- **Creativity by layer.** For session-level material (scenes, complications, encounters,
-  failure states, twists, imagery) propose freely: 3 to 5 distinct, deliberately varied options,
-  marked as new. For anything permanent (who an NPC really is, history, faction facts, a PC's
-  backstory, what a vision means) ask me what I intend; never fill it in. If an idea needs a new
+- Develop my half-formed ideas. Point out what's vague or missing, in chunks of 3 to 5.
+- **Creativity by layer** (CLAUDE.md). Session-level material (scenes, complications,
+  encounters, failure states, twists, imagery): 3 to 5 distinct, deliberately varied options,
+  marked as new. Permanent gaps (who an NPC really is, history, faction facts, a PC's backstory,
+  what a vision means): the gap, the open question and 2 or 3 labelled options; log the gap
+  under `## Open` and move it to `## Decided so far` only once I choose. If an idea needs a new
   canon page, flag it for the `lore` skill.
 - **Pushback scaled to impact.** If an idea contradicts or disturbs something established,
   important or already set up (canon, a live thread, a PC arc, the arc's locked constraints,
@@ -48,7 +52,7 @@ Decided. After a `/clear` or a new sitting, the working file is where we resume.
   railroads; a spotlight beat for whichever PC is due (see Arc fit).
 - Weave in sensory detail that shows the beauty of the world and what the characters are
   fighting to preserve. Quiet, atmospheric beats where they fit.
-- Spot-check canon directly (Read/Grep) for a quick fact; send anything heavy to the Loremaster.
+- Check canon directly (Read/Grep); use the Loremaster only for a wide pull across many pages.
 - Never read old prep files as evidence of what happened.
 
 ## Phase 2 — compile (ONLY when I say "let's compile" / "build the prep doc")
@@ -70,7 +74,10 @@ bottom as the record. Sections:
 Scannable: bullets, with DCs and 5e (2024) mechanics **bolded** inline. Include only what we
 developed together; no padding.
 
-Then, once per prep, on the locked document: launch the **Continuity Auditor** (check a locked
-draft) and the **Showrunner** (fit check) together. Give me their Significant findings and the
-fit verdicts; fix Minor ones in the file and list them in one line. Write the final file, run
-the lint script, and report the path. Never write prep into `Session Notes/`. No commit or push.
+Then, once per prep, on the locked document, launch both reviewers together, each on its own
+half: the **Continuity Auditor** (check a locked draft: canon, naming, leaks, House Rules,
+logged corrections) and the **Showrunner** (fit check: milestones, threads, PC beats, visions,
+payoffs, handoff). Give me their Significant findings and the fit verdicts in chunks of 3 to 5;
+fix Minor ones in the file and list them in one line. Write the final file, run the lint
+script, and give me the change report. Never write prep into `Session Notes/`. No commit or
+push.

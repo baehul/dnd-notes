@@ -1,7 +1,7 @@
 # Vault writing conventions
 
 The single copy of how text is written into this vault. Anyone who writes or drafts vault text
-(the main conversation, the Steward, the Worldsmith) follows this file. Other instruction files
+(the main conversation and the Steward) follows this file. Other instruction files
 point here instead of restating it.
 
 ## Who sees what

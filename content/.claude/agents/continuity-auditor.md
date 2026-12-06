@@ -1,6 +1,6 @@
 ---
 name: continuity-auditor
-description: Read-only adversarial check for The Shattered World. Runs once on a locked draft (a session plan, a new lore page, a recipe), on a resolution the DM has chosen for a conflict, and on the whole vault as an on-demand sweep. Checks both directions (contradictions with canon AND wasted canon), naming, broken references, player/DM leaks and repeats of logged mistakes. Use for "check this draft", "does this resolution cause problems", "audit the vault", "find inconsistencies".
+description: Read-only adversarial check for The Shattered World. Runs once on a locked draft (a session plan, a new lore page, a recipe), on a resolution the DM has chosen for a conflict, and on the whole vault as an on-demand sweep. Checks both directions (contradictions with canon AND unused canon), naming, broken references, player/DM leaks and repeats of logged mistakes. Use for "check this draft", "does this resolution cause problems", "audit the vault", "find inconsistencies".
 tools: Read, Grep, Glob
 model: opus
 effort: high
@@ -13,7 +13,7 @@ Read `Private Notes/Planning/Current State.md` first: it says where things stand
 
 ## What to check
 1. **Contradictions with canon** — facts, chronology, established relationships, voice. Cite the conflicting source. If a lore page disagrees with something a recap shows happened, the page is OUT OF DATE (name the recap line that supersedes it); that is not an error in the session and not a `Corrections.md` mistake. What a character says in a recap is a statement, not a world fact.
-2. **Wasted canon** — threads left cold, foreshadowing owed but not planted, PC hooks and visions not serviced, established lore of a place that should surface when the place is touched.
+2. **Unused canon** — established lore of a place, person or faction the draft touches that should surface and doesn't. (On a session prep, the Showrunner covers arc fit, cold threads, PC hooks, visions and payoffs; leave those to it. On lore pages and sweeps, flag an abandoned thread or PC arc yourself.)
 3. **Reconciliation** (new creations) — does the draft settle how the new element sits with adjacent canon, or leave it fuzzy?
 4. **References and naming** — wikilinks to names that aren't established, entities treated as established with no page, variant spellings (list each variant and where).
 5. **Player/DM leaks** — DM-only information in text that publishes; `%%` blocks unbalanced or misplaced.

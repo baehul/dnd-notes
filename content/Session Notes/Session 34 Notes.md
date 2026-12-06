@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Session 34:"
+title: "Session 34: Dealing and Deliberations"
 tags:
   - session-notes
 ---

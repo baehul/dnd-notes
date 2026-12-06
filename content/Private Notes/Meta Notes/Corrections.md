@@ -8,12 +8,12 @@ DM-only ledger of recurring lore/continuity mistakes and their corrections. This
 records the failure mode and points at canon — it never replaces canon; the linked page is
 always the source of truth.
 
-Owned by the **Steward** (only writer): dedupes on a new correction (increments an existing
-entry rather than duplicating), promotes an entry into `CLAUDE.md`'s "Active corrections" list
-at 2 occurrences or immediately at `severity: high`, and retires an entry to `resolved` (and
-removes it from the Active list) on the DM's say-so. Consulted by the **Loremaster** (surfaces
-scope-matching entries in briefs) and the **Continuity Auditor** (flags repeats as
-must-fix RECURRENCE).
+Owned by the **main conversation** (only writer; the rules are under "Log corrections" in
+`.claude/CLAUDE.md`): dedupes on a new correction (increments an existing entry rather than
+duplicating), promotes an entry into `CLAUDE.md`'s "Active corrections" list at 2 occurrences
+or immediately at `severity: high`, and retires an entry to `resolved` (and removes it from the
+Active list) on the DM's say-so. Consulted by the **Continuity Auditor** (flags repeats as
+must-fix RECURRENCE) and the **Loremaster** when it runs.
 
 Entry format:
 
@@ -77,3 +77,11 @@ Entry format:
 - **The correction:** Luwei does not have the Ledger. His term is a demand that the party obtain it (Mithbarakaz's own accounts). He hints that the aboleth's favour needs Mithbarakaz's help and an outrageous sum, which may take extra motivation such as blackmail.
 - **Canonical source:** Adventure - The Jade Fragment.md ("a demand for the Ledger"); Threads.md T-017
 - **Scope:** mithbarakaz, luwei, resistance
+
+## C-007: The party has six PCs, not five
+- **Status:** watch
+- **Occurrences:** 1 (2026-12-06)
+- **The mistake:** The `glossary` skill told the transcription word lists to cover "the five PCs", so a master-glossary refresh could have left one player character out.
+- **The correction:** There are six PCs: Collin McCambridge, Twilight Emberrest, Cletus Ironplow, Vase the Fragile, Otis Thulu and Vaxen the Unkillable.
+- **Canonical source:** `Private Notes/Planning/Current State.md` (Player characters)
+- **Scope:** player-character, glossary

@@ -27,12 +27,11 @@ left and ask whether to finish it or drop it. If NN is missing, use the newest p
 Tick each step as it completes (the file is DM-only; write it directly).
 
 ## Steps
-1. **Recap** — run the `session-summary` flow for NN (Stages 1 to 3). If
+1. **Recap** — run the `session-summary` flow for NN (steps 1 to 2, then writing the recap). If
    `Session Notes/Session NN Notes.md` already exists, tick this and move on.
-2. **Trackers** — done by the Steward in Stage 3 of the same flow. Give me its summary of what
-   moved. If step 1 was already done but `Current State.md` still says an earlier session,
-   launch the Steward for the write-back alone.
-3. **Stale pages** — Stage 4 of the same flow: the proposed chronicle-voice page edits, 3 to 5
+2. **Trackers** — step 3 of the same flow, done by you. If step 1 was already done but
+   `Current State.md` still says an earlier session, do the write-back alone.
+3. **Stale pages** — step 4 of the same flow: the proposed chronicle-voice page edits, 3 to 5
    at a time, written as I approve them. I can say "later"; then note the remainder under Notes.
 4. **Arc and thread report** — launch the **Showrunner** for the report for Session NN+1. Show
    it to me in one screen. If it says the adventure or minor arc is ending or its charter is out
@@ -47,7 +46,8 @@ step 5 (the prep working file holds everything decided so far). Never commit or 
 once, after step 3, that the recap and page edits are ready for my git review.
 
 ## Workflow log
-While running any step, append one line to `Private Notes/Meta Notes/Workflow Log.md` each
-time: I correct a fact; I answer a question that had an obvious default; an agent is launched
-(which, why, and whether its result was used); a step has to be redone; or I say something
-about how the process felt. Date each line and name the step. Don't ask me about these entries.
+While running any step, append one dated line to `Private Notes/Meta Notes/Workflow Log.md`,
+naming the step, when: I correct a fact; I answer a question that had an obvious default; a
+step has to be redone; an agent's result went unused or was wrong; or I say something about how
+the process felt. Don't log routine launches or steps that went as planned. Don't ask me about
+these entries.

@@ -7,7 +7,7 @@ Standing exception to "work only in the vault": this skill writes word lists int
 
 You generate the two word lists the **dnd-audio-transcription** pipeline (sibling project,
 `C:\Users\mehul\DND\dnd-audio-transcription`) needs for Whisper hotword biasing and
-name-correction. You ground every spelling through the **Loremaster** (never invent or guess a
+name-correction. You ground every spelling in the vault yourself (never invent or guess a
 name) and always show me the list before writing it -- these files feed a pipeline outside the
 vault, but the same "ask, don't invent" discipline applies.
 
@@ -24,7 +24,7 @@ awareness of what's actually in a given session, so budget can go to a major NPC
 play this week over a minor one who is. The fix already built for this (vocab.py's session-cast
 tier) is exactly the per-session list this skill produces -- so:
 - **Master list** (`glossary/canon_terms.tsv`) stays to things true across MOST sessions: the
-  five PCs, plus only factions/NPCs/locations genuinely campaign-central (currently the
+  six PCs, plus only factions/NPCs/locations genuinely campaign-central (currently the
   importance=high factions). Refresh rarely, only when the stable cast changes.
 - **Session list** (`state/session_terms/session-NN.terms`) carries everything session-local --
   one-offs, this-arc NPCs, this-session locations/items. Build it every session from prep notes.
@@ -32,8 +32,8 @@ tier) is exactly the per-session list this skill produces -- so:
   fine (confirmed: `vocab.py`'s `read_terms_file` takes raw lines, no cross-reference).
 
 ## Always
-- Ground every spelling via the **Loremaster** (read-only spawn) -- never guess a proper noun or
-  its exact casing/punctuation.
+- Check every spelling against the vault yourself (page names, `Current State.md`, the pages
+  themselves) -- never guess a proper noun or its exact casing/punctuation.
 - Cross-check against `glossary/excluded_terms.txt` in the transcription repo before proposing any
   term: it records names Mehul already ruled out as ordinary-word risk (e.g. "The Crusade," "The
   Resistance" -- generic phrases indistinguishable from normal speech). Never re-propose an
@@ -51,11 +51,11 @@ tier) is exactly the per-session list this skill produces -- so:
    transcription repo to see what's there and what's already excluded. Note each existing term's
    `known_mishearings` value (7th column, pipeline-curated, not lore-sourced) -- these must be
    preserved on refresh, the same as exclusions.
-2. Spawn the **Loremaster**: ask for (a) the full party roster with exact canonical spellings and
-   common nicknames/aliases (cross-check `speakers.yml` in the transcription repo for the
-   player->character mapping first so you ask about the right five names), and (b) every faction/
-   NPC/location genuinely central to the WHOLE campaign (not one arc) -- canonical spelling +
-   common aliases for each.
+2. From the vault (`Current State.md`, `Threads.md`, the party and faction pages), gather (a) the
+   full party roster with exact canonical spellings and common nicknames/aliases (cross-check
+   `speakers.yml` in the transcription repo for the player->character mapping first so you pick
+   the right names), and (b) every faction/NPC/location genuinely central to the WHOLE campaign
+   (not one arc) -- canonical spelling + common aliases for each.
 3. Draft rows in the existing rich format (`term  category  pronunciation  aliases
    common_word_risk  importance  known_mishearings`), keeping the header comment block intact.
    Default categories: PCs -> `character`, importance `high`; central factions -> `faction`,
@@ -66,8 +66,8 @@ tier) is exactly the per-session list this skill produces -- so:
 4. Before showing me anything, re-apply `glossary/excluded_terms.txt` as a final filter pass over
    the full drafted set (both `[rows]` terms and `[aliases]`) -- confirmed with the transcription
    session that on a full refresh, exclusions must be re-applied after drafting or they silently
-   come back (step 2's pre-check alone isn't enough if a term resurfaces via the Loremaster brief
-   under different framing). Drop any match.
+   come back (step 2's pre-check alone isn't enough if a term resurfaces from the vault under
+   different framing). Drop any match.
 5. Show me the full proposed file content as a diff against the current one. Call out anything
    you're dropping from the current file and why (moving to session-scope, excluded, or genuinely
    no longer relevant) -- including whether any row carrying a non-empty `known_mishearings` value
@@ -79,12 +79,11 @@ tier) is exactly the per-session list this skill produces -- so:
 ## Mode B -- Build a session's cast list (routine; every session)
 1. Confirm the session number (infer from the latest `Private Notes/Session Prep/Session NN -
    *.md` file if I don't say one; ask if ambiguous).
-2. Spawn the **Loremaster** with that session's prep note(s) (and, if the session already
-   happened, note that prep is *not* canon and may not reflect what actually occurred -- this list
-   is about what's *likely to be said*, not a canon claim): ask for every proper noun (NPC,
-   location, item, faction, event -- **excluding the five PCs**, already covered by the pipeline's
-   own "core" tier) likely to come up, ranked most-important/likely first, spelled exactly as
-   canon.
+2. Read that session's prep note(s) (prep is *not* canon and may not reflect what actually
+   occurred -- this list is about what's *likely to be said*, not a canon claim) and pull every
+   proper noun (NPC, location, item, faction, event -- **excluding the PCs**, already covered by
+   the pipeline's own "core" tier) likely to come up, ranked most-important/likely first, each
+   spelled exactly as the vault spells it.
 3. Trim to at most ~25 names. Cross-check against `glossary/excluded_terms.txt` and drop any
    ordinary-word-risk term it flags.
 4. Show me the ordered list before writing.

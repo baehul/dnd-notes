@@ -5,7 +5,7 @@ draft: true
 ---
 # Workflow Log
 
-DM-only. Friction notes on how the assistant setup is working, used as the input to the next audit of `.claude/`. One dated line per event: a fact the DM had to correct, a question that had an obvious default, an agent launch (which, why, whether its result was used), a step that had to be redone, or a remark from the DM about how the process felt. Appended automatically during `/cycle`, `/session-summary` and `prep`; nobody needs to ask.
+DM-only. Friction notes on how the assistant setup is working, used as the input to the next audit of `.claude/`. One dated line per event: a fact the DM had to correct, a question that had an obvious default, a step that had to be redone, an agent result that went unused or was wrong, or a remark from the DM about how the process felt. Routine launches and steps that went as planned are not logged. Appended automatically during `/cycle`, `/session-summary` and `prep`; nobody needs to ask.
 
 ## Round 1 changes (2026-11-16)
 Setup redesigned after the first audit: `Current State.md` digest added and read first by everything; `Threads.md` slimmed to current state; defaults taken with an "Assumed" list instead of questions; diffs shown only for player-facing pages; pushback scaled to impact; creativity by layer; Adventure Designer agent retired into the `prep` skill; charters reduced to minor-arc and adventure files with a session log; `/cycle` and `statblock` added; conventions gathered in `.claude/rules/vault-writing.md`; lint script and hook added.
@@ -68,3 +68,15 @@ Setup redesigned after the first audit: `Current State.md` digest added and read
 - 2026-11-30 (cycle step 4) — Showrunner report returned and was used: the Jade Fragment adventure has ended, a Silver Moon charter is needed, and the minor-arc charter is out of date. Saved to the prep folder so the DM can start step 5 in a fresh session.
 - 2026-11-30 (cycle step 4) — DM took all three charter defaults (the interrogation counts as the trial; Windmill Island stays later and depends on Vase's player; what the ledger shows is left open). Continued the Showrunner to draft the Silver Moon charter and the two charter updates, since it had just read those files.
 - 2026-11-30 (cycle step 4) — Showrunner charter drafts used as returned: Jade Fragment charter closed, minor-arc charter updated, Silver Moon charter written as a draft with 8 open DM decisions.
+- 2026-11-30 · cycle step 5 (prep S35): launched Loremaster for location/NPC brief (Silver Moon, armistice, Lancaster, Vase, Vaxen); Showrunner skipped, step-4 report reused. Result used: folded into the prep working file.
+- 2026-11-30 · cycle step 5 (prep S35): DM answered 'armistice meeting in S35?' with the stated default (later session).
+- 2026-11-30 · cycle step 5 (prep S35): launched Continuity Auditor (locked-draft check) and Showrunner (fit check) on the compiled prep, per prep skill. Result used: fixes applied, questions raised. Auditor caught me treating Collin's Silver Moon trips as private though said at the table in S32 (C-004 pattern).
+- 2026-11-30 · cycle step 5 (prep S35): DM took the stated defaults on four of five post-check questions (mole deflection, Otis beat, Vase buy-in, servant not the emissary); overrode Lancaster (he disappears on the island, not at dinner).
+
+## Round 2 audit: DM preferences (2026-12-06)
+- Chunks of 3 to 5 are the DM's preference for ALL review (recaps, diffs, questions, findings), not just recaps; easier to read, digest and correct.
+- Gaps in permanent lore: name the gap, ask the open question, offer 2 to 3 clearly labelled options; nothing reaches the vault without the DM's choice.
+- Charters, scorecard lines and the Showrunner exist for Claude: the DM relies on Claude to keep arcs on track, keep every plate spinning, and set up and pay off the story. Not to be cut.
+- Trivial player-facing fixes (broken link, vault-matching spelling) may be written directly but must be surfaced to the DM afterwards. Git diffs are too large to review well, so the in-chat report of changes is the real review.
+- No new uses needed; the current set covers everything.
+- Round 2 changes applied 2026-12-06: main conversation writes recaps, lore pages and recipes (Worldsmith retired; Loremaster and Steward optional, Steward on Opus); lore gaps answered with 2 to 3 labelled options; prep review split (Auditor: canon, leaks, naming; Showrunner: arcs, threads, PC beats; Showrunner effort high); chunks, change report and trivial-fix rules stated once in CLAUDE.md; main conversation owns Corrections.md; Current State slimmed to pointers. To watch in the S35 cycle: does the recap read well from Opus, do chunks and change reports work, does anything get dropped from the slimmer digest.

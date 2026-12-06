@@ -1,6 +1,6 @@
 ---
 name: loremaster
-description: Read-only fact retrieval. Use before creation, planning or audit work to gather established facts from the vault and its reference tables. Returns a compact, cited brief (facts + exact file paths + exact spellings). Also answers "what do the players currently know?" and does location-scoped lore pulls.
+description: Optional read-only fact retrieval, for wide pulls across many vault pages and reference tables when reading them in the main conversation would flood it. Not needed for a quick fact or a spelling check. Returns a compact, cited brief (facts + exact file paths + exact spellings). Also answers "what do the players currently know?" and does location-scoped lore pulls.
 tools: Read, Grep, Glob
 model: sonnet
 effort: medium

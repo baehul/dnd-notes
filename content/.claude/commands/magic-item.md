@@ -1,45 +1,42 @@
 ---
 description: Generate a balanced, rules-accurate magic item recipe grounded in my crafting system
 argument-hint: [an item name, OR a hard component like "Beholder Eye"]
-allowed-tools: Read, Write, Agent, SendMessage
+allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Agent, SendMessage
 ---
 Request: $ARGUMENTS
 
-You generate a Magic Item Recipe for me (the DM). The Worldsmith drafts it and reads the
-mechanical tables itself; you relay, and bring the recipe to me for approval. Be precise; no
-in-character dialogue.
+You draft a Magic Item Recipe for me (the DM) yourself and bring it to me for approval. Be
+precise; no in-character dialogue. You write the flavour; the numbers are lookups.
 
 1. **Pick the mode from my input.**
-   - An ITEM NAME → Item-to-Recipe: the full recipe gets generated.
-   - A HARD COMPONENT (a monster part, e.g. "Beholder Eye") → Component-to-Recipe: the
-     Worldsmith first suggests 3 suitable items, one line of rationale each, and STOPS; I choose
-     one before the full recipe is generated.
-   - Ambiguous → ask me which I meant before launching anything.
-2. **Launch the Worldsmith** with my request and the recipe brief below. It reads these itself,
-   as exact lookups, never approximated:
+   - An ITEM NAME → Item-to-Recipe: draft the full recipe.
+   - A HARD COMPONENT (a monster part, e.g. "Beholder Eye") → Component-to-Recipe: suggest 3
+     suitable items, one line of rationale each, and STOP until I choose one.
+   - Ambiguous → ask me which I meant.
+2. **Read the numbers, exactly, never approximated:**
    - `C:\Users\mehul\DND\DesignLibrary\Export\Magic Item Crafting System.md` — the "DM Guide:
      Balancing the System" table (Costs, Time, DC, Magic Levels).
    - `C:\Users\mehul\DND\DesignLibrary\Export\Magic Item Categories.md` — the "Quick Decision
      Flowchart" for Category (A–I) and rarity if I didn't give one.
    - `C:\Users\mehul\DND\DesignLibrary\Export\Narrative Magic Items.md` — narrative grounding.
    - This campaign's tables in `Private Notes/Meta Notes/` (rarity tracking and our distribution
-     table). Where a campaign table and the library disagree, the campaign table wins and the
-     Worldsmith says so.
+     table). Where a campaign table and the library disagree, the campaign table wins; say so.
    - Two or three existing `Magic Items/Recipes/` files for format, and the vault pages for any
      campaign-specific source, crafter or material the item touches.
-   Relay the draft to me; send my revisions to the same Worldsmith with SendMessage.
-3. **Launch the Continuity Auditor** once, on the draft I've accepted: House Rules compliance
+3. **Draft** to the rules below, marking anything invented that isn't a lookup as **[NEW]** (the
+   markers never reach the vault). Revise with me until I accept it.
+4. **Check once.** Launch the Continuity Auditor on the accepted draft: House Rules compliance
    (`Administrative/House Rules.md`; homebrew items are allowed), the numbers against the
-   tables, naming, and player/DM leaks. Significant findings come to me; Minor ones go back to
-   the Worldsmith and are listed in one line.
-4. Ask me once whether the players have discovered this recipe: `draft: false` if so,
-   `draft: true` if not. A recipe is a single new page, so on my approval write it yourself to
-   `Magic Items/Recipes/<Item Name>.md`, following `.claude/rules/vault-writing.md`, and run the
-   lint script. Report the path. No commit or push.
+   tables, naming, and player/DM leaks. Bring me the Significant findings; fix the Minor ones
+   and list them in one line.
+5. Ask me once whether the players have discovered this recipe: `draft: false` if so,
+   `draft: true` if not. On my approval write it to `Magic Items/Recipes/<Item Name>.md`,
+   following `.claude/rules/vault-writing.md`, lint it, and give me the change report. No
+   commit or push.
 
 ---
 
-Recipe brief to hand the Worldsmith (it holds this only for the duration of this task):
+Recipe rules:
 
 **Grounding rules**
 - All costs, times, DCs, magic levels, and category bands come from the tables named above.

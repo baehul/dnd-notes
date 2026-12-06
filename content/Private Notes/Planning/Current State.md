@@ -4,7 +4,7 @@ tags:
 ---
 # Current State
 
-DM-only digest of where the campaign stands. Read this before stating anyone's identity, status, location or what the party knows. Updated after every session recap. Detail lives in [[Threads]] and the Session Notes; this file only says what is true NOW.
+DM-only digest of where the campaign stands. Read this before stating anyone's identity, status, location or what the party knows. Updated after every session recap. Each line says what is true NOW in a phrase and points at its [[Threads]] row; the detail lives in the row and the Session Notes. Facts with no row (who someone is, standing relationships) stay here.
 
 ## Cycle
 - Played: Session 34
@@ -12,49 +12,48 @@ DM-only digest of where the campaign stands. Read this before stating anyone's i
 - [x] 2 Trackers updated (Threads, Current State, scorecard line)
 - [x] 3 Stale pages reviewed
 - [x] 4 Arc and thread report
-- [ ] 5 Prep for Session 35 compiled
-- Notes: S35 report saved at Private Notes/Session Prep/Session 35 - Showrunner Report.md (pass it to prep). Jade Fragment charter closed; Silver Moon charter drafted 2026-11-30 (8 open DM decisions listed in it) and minor-arc charter updated. Carried from S33 cycle: Lair Shop Ettercap rumour still points to the Jade Fragment.
+- [x] 5 Prep for Session 35 compiled
+- Notes: S35 prep compiled and checked (Private Notes/Session Prep/Session 35 - Prep.md); confirm Vase's player's buy-in before play. Jade Fragment charter closed; Silver Moon charter drafted 2026-11-30 (8 open DM decisions listed in it) and minor-arc charter updated. Carried from S33 cycle: Lair Shop Ettercap rumour still points to the Jade Fragment.
 
 ## As of Session 34
-- **Where the party is:** Back on its own island (the Lair), under way toward Silver Moon. A huge silver spherical tectonic island is in sight ahead and approaching quickly at the end of S34 (the arrival at Silver Moon is imminent). The DM said the party spent only the span from dusk to dawn on the Jade Fragment.
-- **How the session ended:** Lancaster Slickwhistle appeared in the party's dining room the morning after the second night and asked to join them. Earlier in S34: Luwei received the party at his home in the sinkhole at the island's heart (the party was told it is his home), where Alexandra hung unconscious in roots. He questioned Collin over bringing her and over the device he wears nightly to shield his mind (the party understood this to mean the ring), then agreed to help her on condition she stays as his ward, serving him, with Collin to persuade her. He forgave Otis for a token (a pot of reeds, planted). He gave the party an errand to Silver Moon (I-018) and left on urgent matters, refusing further information.
-- **Major arc / minor arc:** Arc 2, The Terramancers' Bargain (in progress). Minor arc: The Whisper and the Deep (draft). Adventure: The Jade Fragment (draft charter; S34 its third session). Milestone: Luwei's terms landed (S34): Alexandra's status set, the ledger errand, the token for Otis, Luwei's hint at an aboleth in Twilight's order. Next: the voyage, the Silver Moon errand and the armistice there.
-- **With the party:** the six PCs, and on the island Professor Sylas Thistlethorn and Bloos (found in the library, S34); Lancaster aboard from the last morning. Alexandra stays with Luwei as his ward. Luwei is not with them.
+- **Where the party is:** aboard the Lair, arriving at Silver Moon; the silver spherical island was approaching fast at the end of S34. Only dusk to dawn was spent on the Jade Fragment (DM).
+- **How S34 ended:** Lancaster appeared in the dining room and asked to join (T-033). Earlier, Luwei's audience set his terms (T-001, T-002, T-005, I-018).
+- **Arcs:** Arc 2, The Terramancers' Bargain · minor arc: The Whisper and the Deep · adventure: Silver Moon (charter draft), beginning on arrival, S35 its first session. The Jade Fragment closed after S34.
+- **With the party:** the six PCs; Sylas and Bloos on the Lair; Lancaster aboard since the last morning. Alexandra stayed with Luwei (T-005).
 
 ## Player characters
-All six level 7 per their Local Notes crafting references (2026-10-10). Player names are not stated in any recap; see Unclear.
-- **Collin McCambridge** (Trey, per the Luwei and Lord Eobard Aurum pages) — Lord Eobard Lucidean Aurum, heir and ninth-born son of High Baron Magnus Aurum; the party and Alexandra know it (told S28, fact from S30, full name S31); Otis has known since the S19 aside. Rogue 4 / Wizard 3, familiar Jeeves, patron Luwei. In S34 his hair was brown again and his eyes no longer gold after the first night (the party read it as Luwei, satisfied, returning the disguise he had granted; DM 2026-11-30). He told Luwei his loyalties lie with Luwei and the party, offered to stop wearing the mind-shielding device, left his sister with Luwei, and holds Luwei's errand. Holds the glowing hair (I-017). H-001, H-007, T-001, T-003.
-- **Twilight Emberrest** (name in Local Notes: Armaan) — tabaxi cleric (Trickery 7) of the Cult of the Goddess Whose Name Is Night, married to Dawn. Heals and leads the party's talks; tends Sylas; holds the Scroll of Imprisonment (I-005). In S34 Luwei told him another of his order already researches with an aboleth. H-003, H-002 (named Vaxen leader, S15).
-- **Cletus Ironplow** (Sean, per the Magic Item Rarity table) — duergar Armorer artificer 7, Cult-schooled, "the 14th" (S31). Builds the Keystone Lens when an aboleth eye is found (H-005). In S34 Luwei questioned him about aboleths and the party named the Six-Eyed Tentacle. Studies the Engine with Sylas, Otis and Bloos. Cellar experiment (T-035), Sylas's harness (I-015), Pearl of Power (I-011).
-- **Vase the Fragile** (name in Local Notes: Dugan) — Vase Argilla, Fighter 1 / Bard 6; son of sky pirate Captain Clay Argilla and nephew of Mithbarakaz (told to Luwei in S33 and S34; DM: true); holds the Ring of Restless Revelation (I-012; DM 2026-11-30), wore it the first night of S34 and was kept from rest by strange whispers. Keeps the old path; vowed no books from the Library (kept, S29). Went with Luwei's errand gladly since it takes him to his uncle. H-006.
-- **Otis Thulu** (name in Local Notes: Jonny) — goliath Barbarian 7 (World Tree), Blood Horde. Knows Collin's identity since S19 and crushed Luwei's eye (T-002). Forgiven by Luwei on condition of a token; planted the pot of reeds under his tree (I-019). Felt something tied to the world tree and a heartbeat in Luwei's chamber (T-039); the presence around him on the party's island waits for him to name it (H-008). Worried about the Blood Horde.
-- **Vaxen the Unkillable** (name in Local Notes: Rahul) — orc Champion 7, Blood Horde, the party's named leader (S15, S31). Bears the Restless Blade (I-008, Auntie Dorian's service). In S34 Luwei told him he bears the touch of Terramancy. H-002, H-004.
+All six level 7 per their Local Notes crafting references (2026-10-10). Player names per the transcription project's `speakers.yml` (DM 2026-12-06).
+- **Collin McCambridge** (Trey) — Lord Eobard Lucidean Aurum; the party and Alexandra know (S28, S30, S31), Otis since S19. Rogue 4 / Wizard 3, familiar Jeeves, patron Luwei. Hair brown and eyes no longer gold again (the party reads it as Luwei returning the disguise). Holds Luwei's errand and the glowing hair. H-001, H-007, T-001, T-003, I-017, I-018.
+- **Twilight Emberrest** (Armaan) — tabaxi cleric (Trickery 7) of the Cult of Night, married to Dawn. Heals, leads the party's talks, tends Sylas. Holds the Scroll of Imprisonment. H-002, H-003, I-005.
+- **Cletus Ironplow** (Sean) — duergar Armorer 7, Cult-schooled, "the 14th". Builds the Keystone Lens once an aboleth eye is found; studies the Engine with Sylas. H-005, T-004, T-035, I-011, I-015.
+- **Vase the Fragile** (Aidan, also Dugan) — Vase Argilla, Fighter 1 / Bard 6, son of Captain Clay Argilla, nephew of Mithbarakaz (DM: true). Keeps the old path; vowed no books from the Library (kept, S29). Holds the Ring of Restless Revelation. H-006, I-012, T-015.
+- **Otis Thulu** (Jonathan, also Jonny) — goliath Barbarian 7 (World Tree), Blood Horde, worried for it. Knows Collin's identity since S19. Forgiven by Luwei; reeds planted under his tree. T-002, T-039, H-008, I-013, I-019.
+- **Vaxen the Unkillable** (Rahul) — orc Champion 7, Blood Horde, the party's named leader. Bears the Restless Blade; Luwei said he bears the touch of Terramancy. H-002, H-004, I-008, T-012.
 
 ## People
 ### Travelling with the party or living on the Lair
-- **Lady Alexandra Aurum** (page published 2026-11-16) — Collin's sister, Aurum blood placed in the church · stays with Luwei as his ward, serving him, in the sinkhole chamber on the Jade Fragment (S34, as said); the party left her there and Collin hopes to see her soon. Luwei said she would not survive the voyage and her poisoning is far worse than Collin's (as said). Admitted she was the gnome posing as Mulvin (S31, DM 2026-11-08: true); the whole party knows (DM 2026-11-16) · T-005, T-038.
-- **Professor Sylas Thistlethorn** — gnome historian freed from the shell in S30, awake since S31, wheelchair, cannot feel his legs · on the party's island, reading in the library (S34) · remembers meeting his brother that morning, then nothing (T-031); DM only: planned shop role (T-006).
-- **Bloos** — moth-person, cursed druid, Lair resident (S30) · keeping Sylas company and helping the study of the Engine (S34); Sylas thinks he is the source of the island's Terramancy (as said, S31) · Characters/Party/Bloos.md.
-- **Lancaster Slickwhistle** — Resistance top agent · on temporary leave from the Cult of Night (S30); left the party's library in S31; reappeared in the dining room on the last morning of S34 and asked to join them · T-009, T-033.
+- **Lady Alexandra Aurum** (page published 2026-11-16) — Collin's sister, Aurum blood placed in the church; was the gnome posing as Mulvin and says she stabbed Sylas (the whole party knows both) · stays as Luwei's ward in the sinkhole on the Jade Fragment (S34) · T-005, T-038.
+- **Professor Sylas Thistlethorn** — gnome historian, wheelchair, cannot feel his legs · on the Lair with Bloos, studying the Engine · DM only: planned shop role · T-006, T-031.
+- **Bloos** — moth-person, cursed druid, Lair resident · Sylas thinks he is the source of the island's Terramancy (as said, S31).
+- **Lancaster Slickwhistle** — Resistance top agent, on leave from the Cult of Night · aboard, asking to join (S34) · T-009, T-033.
 ### The Resistance
-- **Luwei, the Whisper in the Reed** — Collin's patron, owner of the Jade Fragment · received the party at his home in S34, an eastern-style dragon, moss-covered and antlered · party knows his name, that the island is his and that he demanded Collin and Otis (S26, S30, S32, S33; DM 2026-11-16) · public: a green dragon of great age and Collin's patron (published DM 2026-11-23) · DM only: an unhatched egg that is stirring (T-001); his Whisper Reeds carry every word spoken on the island to him (S31 DM block); the sinkhole at the island's heart is his nest and home, which the party was told only as his home (DM 2026-11-23) · T-001, T-002, T-009, T-038, T-039.
-- **Ozhkaar** — blinded dragonborn patrol leader who ambushed the party (S32) · alive, on patrol · P-022.
-- **Ribbik** — young kobold tender, serving a couple of months (S32) · led the party down and back in S34; carried moss bundles; gave Collin shifting answers about hot stones and was visibly told not to say (T-040) · P-022.
-- **Sendryr Ogami** — Cult of Night religious leader · Lancaster tried to talk sense into her; she would jump at a chance for peace (as said, S31) · T-032.
-- **Mithbarakaz** — Ancient One, dragon of Silver Moon, Vase's uncle per Vase's page · Collin says he double-deals both sides (as said, S32); Luwei says he prospers, has bought into the peace in many ways, and holds proof of the mole (as said, S34) · T-017, P-011.
-- **Auntie Dorian**, **The Ferryman** — swamp hosts of S29; Dorian gave Vaxen the blade (I-008) · no pages yet (P-007, P-008).
-- **Dawn** — Twilight's wife, a professor · only a crow message (S13) · DM only: at the aboleth's hydrosphere (DM 2026-10-11) · H-003.
-- **Broomhilda Bonebelly**, **Gnarl Thulu**, the Djinn Emissary — captured by the Crusade (S15, as reported by Lancaster) · still held (DM 2026-11-16) · party knows · T-010.
+- **Luwei, the Whisper in the Reed** — Collin's patron, owner of the Jade Fragment; eastern-style dragon, moss-covered and antlered · the party knows his name and has been to his home; public page: a green dragon of great age · DM only: the stirring egg, the Whisper Reeds, the sinkhole is his nest · T-001, T-002, T-009, T-038, T-039.
+- **Mithbarakaz** — Ancient One, dragon of Silver Moon, Vase's uncle · Collin says he double-deals both sides (as said, S32); Luwei says he prospers, has bought into the peace and holds proof of the mole (as said, S34) · T-017, I-018, P-011.
+- **Ozhkaar** (blinded dragonborn patrol leader, S32) and **Ribbik** (young kobold tender, S32, S34) · P-022, T-040.
+- **Sendryr Ogami** — Cult of Night religious leader · would jump at a chance for peace (as said, S31) · T-032.
+- **Auntie Dorian**, **The Ferryman** — swamp hosts of S29; Dorian gave Vaxen the blade · P-007, P-008, I-008.
+- **Dawn** — Twilight's wife, a professor · only a crow message (S13) · DM only: at the aboleth's hydrosphere · H-003.
+- **Broomhilda Bonebelly**, **Gnarl Thulu**, the Djinn Emissary — held by the Crusade · party knows · T-010.
 ### The Crusade
-- **High Inquisitor Varius** — hired the party to fetch Sylas (S22), now asking the Ecclesia for a pause in the war (as said by Lancaster, S30) · party believes he would kill them if they returned · DM only: building a case to excommunicate Alexandra (K-002).
-- **High Baron Magnus Aurum** — Collin and Alexandra's father · alive; Alexandra says he told everyone Eobard was dead (S29) · her relic is probably heading to him (T-028).
-- **Duke Ephraim Aurum** — Alexandra's uncle, former governor of the Sun Spire; House Cuprum now commands it (DM 2026-11-08) · sails the islands drinking (as said by Alexandra, S31) · in S34 Collin told Luwei the party stole a book and messages about Terramancy from him and found the Harmony Engine at his place (DM 2026-11-30) · P-018.
-- **Lord August Aurum**, **Lord Romauld Aurum** — Collin's siblings (as said, S28, S30) · August did not recognise Collin (as said) · H-004 (duel never fought).
-- **Mulvin Thistlethorn** — Sylas's brother · chained at the docks in S22, left behind; Collin sensed the Ecclesia Solari holds him (S31) · T-030.
+- **High Inquisitor Varius** — hired the party to fetch Sylas (S22); asking the Ecclesia for a pause in the war (as said by Lancaster, S30) · the party believes he would kill them · DM only: building a case to excommunicate Alexandra · T-007, K-002.
+- **High Baron Magnus Aurum** — Collin and Alexandra's father · alive; told everyone Eobard was dead (as Alexandra said, S29); her relic is probably heading to him · T-028.
+- **Duke Ephraim Aurum** — Alexandra's uncle, former governor of the Sun Spire, which House Cuprum now commands · sails the islands drinking (as Alexandra said, S31) · the party stole his book and messages about Terramancy and found the Harmony Engine at his place (as Collin told Luwei, S34) · P-018.
+- **Lord August Aurum**, **Lord Romauld Aurum** — Collin's siblings · August did not recognise Collin (as said) · H-004.
+- **Mulvin Thistlethorn** — Sylas's brother · Collin sensed the Ecclesia Solari holds him (S31) · T-030.
 ### Others
-- **Callum and Cole McCambridge** — butlers and steward of the Aurum household; Collin's chosen family; killed by his father (as said, S30). Cole is the steward in Collin's S19 account (P-014).
-- **The Six-Eyed Tentacle of the Deep Icy Waters** — aboleth Ancient One; the party has read of it (S25); the party takes it to be the aboleth Luwei meant, the one the Cult of Night uses for research, bound by old magic to grant a boon for gold and service (S34); eye wanted for the Keystone Lens (T-004).
-- **Winfrey** — Sylas's owl automaton (S31, I-015).
+- **Callum and Cole McCambridge** — butlers and steward of the Aurum household; Collin's chosen family; killed by his father (as said, S30). Cole is the steward in Collin's S19 account · P-014.
+- **The Six-Eyed Tentacle of the Deep Icy Waters** — an aboleth the party has read of (S25) · the party takes it to be the one Luwei meant; its eye is wanted for the Keystone Lens · DM only: a member of the Ancient Ones · T-004.
+- **Winfrey** — Sylas's owl automaton · I-015.
 
 ## Live threads
 - T-001 Luwei's demand — met at his home (S34); terms landed: Alexandra's ward status, the token for Otis, the Silver Moon errand; he left on urgent matters and said the party has not earned back his good graces.
@@ -89,7 +88,7 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - H-006 Vase's backstory hooks — uncle, Argilla name; unused hooks remain.
 - H-007 Collin's aim against House Aurum — softened toward Alexandra (S31); left her with Luwei (S34).
 - H-008 Otis's dying-tree dream — the grafted leaf's tree is more vibrant (S34); the presence awaits a name.
-- K-001 Operation Green Thunder — party's figure is about 4 days after S34; DM only: pushed out one week, so about 11 (S34 added two nights and a day; DM 2026-11-30).
+- K-001 Operation Green Thunder — party's figure is about 4 days after S34; DM only: pushed out one week, so about 11 (S34 added two nights and a day; DM 2026-11-30). DM only: pushed out again, it does not fire or come up during the Silver Moon trip (DM 2026-11-30); new count not set.
 - K-002 Varius's two weeks of silence — counting from S29 (DM only).
 - K-003 Ceasefire meeting at Silver Moon — no fixed date; Vase says within weeks.
 - I-004 Essence of the Mindless — held, unused.
@@ -121,7 +120,6 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - DM only (locked, Major Arcs.md): the Terramancer betrayal and sun-plot are surfaced in Arc 4 only.
 
 ## Unclear
-- Player names: bare names (Trey, Armaan, Dugan, Rahul, Jonny) sit in the Local Notes of the player pages; only Trey is tied to a character elsewhere (Luwei, Lord Eobard Aurum pages). Cletus's has none.
 - Who the gnome standing beside Alexandra in the S28 fight was: T-025 (archived) says Sylas, but the S28 recap has Sylas entombed apart from her.
 - Whether the "foolish uncle" Alexandra named in S28 is Duke Ephraim (T-027).
 - Whether Lancaster comes aboard to stay, and how he found the island.
