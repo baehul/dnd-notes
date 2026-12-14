@@ -85,3 +85,11 @@ Entry format:
 - **The correction:** There are six PCs: Collin McCambridge, Twilight Emberrest, Cletus Ironplow, Vase the Fragile, Otis Thulu and Vaxen the Unkillable.
 - **Canonical source:** `Private Notes/Planning/Current State.md` (Player characters)
 - **Scope:** player-character, glossary
+
+## C-008: A DM aside to one player is not something the party learned
+- **Status:** watch
+- **Occurrences:** 1 (2026-12-07)
+- **The mistake:** The Session 35 recap draft put into the visible text what the DM told Vase's player directly (that Vase knows of less-known mining beyond the Silvered Peaks), as if the party had heard it.
+- **The correction:** A DM line addressed to one player about what their character knows is a private aside: canon, but kept out of the visible recap and recorded in the recap's `%%` block and in `Threads.md` with who knows. Check the transcript line's speaker and addressee before putting knowledge into the visible text.
+- **Canonical source:** CLAUDE.md ("Player knowledge vs. DM knowledge"); DM ruling 2026-12-07
+- **Scope:** recaps, transcripts, player-knowledge

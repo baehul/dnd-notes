@@ -31,6 +31,8 @@ Sendryr speaks in an ethereal, soft tone, often answering questions with another
 
 Unlike the isolationists in the Cult, Sendryr cannot abide the suffering of the [[In-Between Isles]]. She views the pain of the common people not as a statistic, but as a spiritual wound on the world. This compassion drives her to push the assembly to support [[The Resistance]] more than they already do.
 
+The party later learned from [[Lancaster Slickwhistle|Lancaster]] that Sendryr had sent [[Dawn]] on a research mission to the hydrosphere of the Six-Eyed Tentacle of the Deep Icy Waters, paid for by the Cult and meant as much as a peace offering as a study, in the hope of building ties with the [[Ancient Ones]].
+
 %%
 # Current Activities: The Pilgrimage
 Sendryr is rarely found sitting still at the [[Monastery of Night]]. She spends much of her time on dangerous "Pilgrimages" across the [[In-Between Isles]].
