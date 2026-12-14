@@ -12,8 +12,8 @@ DM-only digest of where the campaign stands. Read this before stating anyone's i
 - [x] 2 Trackers updated (Threads, Current State, scorecard line)
 - [x] 3 Stale pages reviewed
 - [x] 4 Arc and thread report
-- [ ] 5 Prep for Session 37 compiled
-- Notes: S35 cycle closed 2026-12-13 (S36 played from its prep; step 5 left uncompiled). For S37 prep: the drill's stat block for Rooms 4–5; K-001 Green Thunder new count; Silver Moon charter items (Ledger contents, meeting timing, next adventure, GSC tracking of the Lair, Varius news, T-033 milestone). Carried from S34: Lair Shop Ettercap rumour still points to the Jade Fragment.
+- [x] 5 Prep for Session 37 compiled
+- Notes: S37 prep compiled 2026-12-13 and reviewed (Auditor, Showrunner). Items parked for S38 prep are in the S37 prep's Open list (private confrontation, Luwei and the reeds, the adventure's remaining sessions, K-001's count by S38). Carried from S34: Lair Shop Ettercap rumour still points to the Jade Fragment.
 
 ## As of Session 36
 - **Where the party is:** deep in the mines beneath the Silver Moon, the evening of the arrival day, a few hours after a quake. They came down by a hidden freight lift behind a library shelf, passed Carl's cart platform (Vase disguised as a company official), and at a three-way split took the right-hand track toward voices. Mithbarakaz's guests; their island orbits the Silver Moon. Sylinger believes they went to their rooms.
