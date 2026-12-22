@@ -7,22 +7,22 @@ tags:
 DM-only digest of where the campaign stands. Read this before stating anyone's identity, status, location or what the party knows. Updated after every session recap. Each line says what is true NOW in a phrase and points at its [[Threads]] row; the detail lives in the row and the Session Notes. Facts with no row (who someone is, standing relationships) stay here.
 
 ## Cycle
-- Played: Session 36
+- Played: Session 37
 - [x] 1 Recap written
 - [x] 2 Trackers updated (Threads, Current State, scorecard line)
 - [x] 3 Stale pages reviewed
 - [x] 4 Arc and thread report
-- [x] 5 Prep for Session 37 compiled
-- Notes: S37 prep compiled 2026-12-13 and reviewed (Auditor, Showrunner). Items parked for S38 prep are in the S37 prep's Open list (private confrontation, Luwei and the reeds, the adventure's remaining sessions, K-001's count by S38). Carried from S34: Lair Shop Ettercap rumour still points to the Jade Fragment.
+- [x] 5 Prep for Session 38 compiled
+- Notes: S38 prep compiled 2026-12-20 and reviewed (Auditor, Showrunner). Open for S39 prep (in the S38 prep's Open list): adventure length, Sylinger and the buy-back, whom Mithbarakaz sent and the grandson's fate, Luwei and the reeds, K-001's count, the buy-back and miners rulings for Mithbarakaz's hidden block (propose after S38 is played). Carried from S34: Lair Shop Ettercap rumour still points to the Jade Fragment.
 
-## As of Session 36
-- **Where the party is:** deep in the mines beneath the Silver Moon, the evening of the arrival day, a few hours after a quake. They came down by a hidden freight lift behind a library shelf, passed Carl's cart platform (Vase disguised as a company official), and at a three-way split took the right-hand track toward voices. Mithbarakaz's guests; their island orbits the Silver Moon. Sylinger believes they went to their rooms.
-- **How S36 ended:** an explosion-like rumble off to one side; the chatter ahead turned to yelling. Someone called the lift back up after them, so someone may know they are below. The party now suspects Mithbarakaz is poorer than he seems (T-017, I-018).
-- **Arcs:** Arc 2, The Terramancers' Bargain · minor arc: The Whisper and the Deep · adventure: Silver Moon (charter draft), S36 its second session.
-- **With the party:** the six PCs, on their own in the mines (Sylinger left at the castle). Bloos on the party's island; Sylas and Winfrey away along a ley line hunting components (T-006); Lancaster vanished on arrival with business of his own on the Silver Moon (T-033). Alexandra stays with Luwei (T-005).
+## As of Session 37
+- **Where the party is:** still deep in the mines beneath the Silver Moon, the same evening as the arrival day, just out of the company's ice refinery by a side passage through its broken wall. They came down by the hidden freight lift behind the library shelf (S36). Mithbarakaz's guests; their island orbits the Silver Moon. Sylinger believes they went to their rooms.
+- **How S37 ended:** at the refinery the party freed two young Remorhazes from a steam rig that hurt them; Captain Hallarair killed their mother from inside. Vase named himself Lord Vase Argilla before about a dozen guards. Hallarair, left alive and threatening, said friends would keep him company as workers returned, and the party slipped out (T-041).
+- **Arcs:** Arc 2, The Terramancers' Bargain · minor arc: The Whisper and the Deep · adventure: Silver Moon (charter draft), S37 its third session.
+- **With the party:** the PCs, on their own in the mines (Vaxen absent at the table in S37) (Sylinger left at the castle). Bloos on the party's island; Sylas and Winfrey away along a ley line hunting components (T-006); Lancaster vanished on arrival with business of his own on the Silver Moon (T-033). Alexandra stays with Luwei (T-005).
 
 ## Player characters
-All six level 7 per their Local Notes crafting references (2026-10-10). Player names per the transcription project's `speakers.yml` (DM 2026-12-06).
+All six are level 8 (DM 2026-12-13; which session is not recorded yet). Class levels below are still from the level 7 sheets (2026-10-10). Player names per the transcription project's `speakers.yml` (DM 2026-12-06).
 - **Collin McCambridge** (Trey) — Lord Eobard Lucidean Aurum; the party and Alexandra know (S28, S30, S31), Otis since S19. Rogue 4 / Wizard 3, familiar Jeeves, patron Luwei. Hair brown and eyes no longer gold again (the party reads it as Luwei returning the disguise). Holds Luwei's errand and the glowing hair. H-001, H-007, T-001, T-003, I-017, I-018.
 - **Twilight Emberrest** (Armaan) — tabaxi cleric (Trickery 7) of the Cult of Night, married to Dawn. Heals, leads the party's talks, tends Sylas. Holds the Scroll of Imprisonment. H-002, H-003, I-005.
 - **Cletus Ironplow** (Sean) — duergar Armorer 7, Cult-schooled, "the 14th". Builds the Keystone Lens once an aboleth eye is found; studies the Engine with Sylas. H-005, T-004, T-035, I-011, I-015.
@@ -40,6 +40,7 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - **Luwei, the Whisper in the Reed** — Collin's patron, owner of the Jade Fragment; eastern-style dragon, moss-covered and antlered · the party knows his name and has been to his home; public page: a green dragon of great age · DM only: the stirring egg, the Whisper Reeds, the sinkhole is his nest · T-001, T-002, T-009, T-038, T-039.
 - **Mithbarakaz** — Ancient One, the Silvered Blizzard, Lord Protector of the Silver Moon, Vase's uncle · the party has met him (S35): he wants peace at any cost and is delaying the talks for the Horde, refused to fund the eye, knows Luwei is Collin's patron (as Collin told the party) · Collin says he double-deals both sides (S32); Luwei says he holds proof of the mole (S34); since S36 the party suspects he is poorer than he seems · T-017, I-018, I-020, P-011.
 - **Sylinger** — Mithbarakaz's silver-scaled dwarf servant, guiding Vase and the party this week (S35); listened at the library door unnoticed and thinks they went to their rooms (S36) · T-017, T-032.
+- **Captain Hallarair** — gnome guard captain in rune-lit armour, guards the company's product at the ice refinery in the mines · killed the Remorhaz from inside after Vase saved him; claims Vase's uncle knows what goes on (DM: claim only); means to ruin Vase (Vase's reading); left alive at the refinery (S37) · T-041.
 - **Carl** — gruff duergar foreman with draconic eyes and scales, running a mining crew for "the company" (Vase guesses the GSC) at a cart platform in the mines; took the party for company people (S36) · T-017.
 - **Ozhkaar** (blinded dragonborn patrol leader, S32) and **Ribbik** (young kobold tender, S32, S34) · P-022, T-040.
 - **Sendryr Ogami** — Cult of Night religious leader · would jump at a chance for peace (as said, S31) · T-032.
@@ -70,25 +71,26 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - T-013 Project Orchestra and the Ostinato Accumulator — Luwei said it uses a different, far more destructive device (S34, as said).
 - T-014 Ecclesia Solari and House Aurum — Alexandra now says the church did not poison her.
 - T-015 Ring visions — Vase wore the ring again (S34); one reading left (DM only).
-- T-017 Mithbarakaz works both sides — told to Vase by Collin (S32); met in S35, sincere about peace by Collin's and Vaxen's reading; in S36 the stripped library, thinning veins and a cart of fine goods sent below lead the party to suspect he is poorer than he seems.
+- T-017 Mithbarakaz works both sides — told to Vase by Collin (S32); met in S35, sincere about peace by Collin's and Vaxen's reading; in S36 the stripped library, thinning veins and a cart of fine goods sent below lead the party to suspect he is poorer than he seems; in S37 the company's ice refinery, and Hallarair's claim that the uncle knows (claim only).
 - T-024 Alexandra's pendant and the explosion — pendant whereabouts unrecorded.
 - T-026 The warding eyes — new eye's fate unrecorded (check).
 - T-027 Alexandra's foolish uncle — unnamed.
 - T-031 Sylas's memory gap — lost the Library morning; Alexandra says she stabbed him.
-- T-032 Armistice at Silver Moon — negotiations begin within the week; Mithbarakaz is trying to delay them for the Horde (as said, S35). DM only: Mithbarakaz is the S30 "businessman with friends on both sides" brokering it (DM 2026-12-07).
+- T-032 Armistice at Silver Moon — negotiations begin within the week; Mithbarakaz is trying to delay them for the Horde (as said, S35); Collin fears blame from the refinery could sink the treaty (S37). DM only: Mithbarakaz is the S30 "businessman with friends on both sides" brokering it (DM 2026-12-07).
 - T-033 Lancaster's new base — joined the party at breakfast, then vanished on arrival at the Silver Moon (S35).
 - T-035 Cletus's cellar experiment — plants, fungus and glowing crystals.
 - T-036 Collin's visions on the island — only Collin saw the mouths aimed at Otis; a serpent then swallowed Otis (S33).
 - T-038 Luwei's House Aurum claim — his claim only; DM only: refers to Collin's first quest and the Sun Spire (S33).
 - T-039 The heartbeat beneath the sinkhole — Otis felt it, Collin and Twilight a rumble; the party guesses eggs (S34); DM only: an unhatched egg.
 - T-040 Hot stones and moss bundles — Ribbik's bundles and her shifting answers (S34).
+- T-041 The ice refinery and Captain Hallarair — young Remorhazes freed, mother dead; Hallarair alive, threatening, knows Vase's name and face (S37).
 - H-001 Collin's lost magic — returning; hair brown and eyes no longer gold, read by the party as Luwei returning the disguise (S34).
 - H-002 Vaxen as leader — Vaxen holds it, Twilight accepted (S31); carried the vote to go deeper into the mines (S36).
 - H-003 Twilight and Dawn — Lancaster told the party she works with the Six-Eyed Tentacle at its hydrosphere (S35); the party agreed to reach her. DM only: the bond.
 - H-005 Cletus's Keystone Lens — waiting on an aboleth eye.
-- H-006 Vase's backstory hooks — home on the Silver Moon as Lord and ward (S35); Vase alone knows of the mining beyond the Silvered Peaks (still Vase-only, DM 2026-12-13); remembered his uncle calling the Silver Moon a Lair (S36); unused hooks remain.
+- H-006 Vase's backstory hooks — home on the Silver Moon as Lord and ward (S35); the party knows of the mining over the mountains since Vase asked about it aloud (S37; DM 2026-12-20); named himself Lord Vase Argilla to the refinery guards (S37); remembered his uncle calling the Silver Moon a Lair (S36); unused hooks remain.
 - H-007 Collin's aim against House Aurum — softened toward Alexandra (S31); left her with Luwei (S34).
-- H-008 Otis's dying-tree dream — the grafted leaf's tree is more vibrant (S34); the presence awaits a name; felt the Silver Moon's ice in pain and life deep below (S36).
+- H-008 Otis's dying-tree dream — the grafted leaf's tree is more vibrant (S34); the presence awaits a name; felt the Silver Moon's ice in pain and life deep below (S36); felt a great wave of pain in the Remorhaz's mouth (S37).
 - K-001 Operation Green Thunder — party's figure is about 4 days after S34; DM only: pushed out one week, so about 11 (S34 added two nights and a day; DM 2026-11-30). DM only: pushed out again, it does not fire or come up during the Silver Moon trip (DM 2026-11-30); new count not set.
 - K-002 Varius's two weeks of silence — counting from S29 (DM only).
 - K-003 Ceasefire meeting at Silver Moon — signing about a week off; negotiations within the week (S35).
@@ -102,7 +104,7 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - I-014 The key system — DM only.
 - I-015 Winfrey and the harness — given (S35).
 - I-017 The glowing hair — not mentioned in S34; Alexandra, whom it led to, was found.
-- I-018 Luwei's errand: Silver Moon — arrived and reported (S35); no gold, no proof yet; Mithbarakaz sees the Engine next; the party is in the mines, unaware the Ledger lies at their bottom (S36).
+- I-018 Luwei's errand: Silver Moon — arrived and reported (S35); no gold, no proof yet; Mithbarakaz sees the Engine next; the party is in the mines, unaware the Ledger lies at their bottom (S36); left the refinery by a side passage (S37).
 - I-019 Luwei's gift: the pot of reeds — planted under Otis's tree; DM only: Whisper Reeds.
 - I-020 Mithbarakaz's gift to Vase — left in their lodging (as said, S35); not yet found.
 - Dormant: T-010 Captured allies; T-011 Jitterhop's contacts; T-028 The compass; T-030 Mulvin's fate; H-004 Vaxen's duel with August.
@@ -120,6 +122,7 @@ All six level 7 per their Local Notes crafting references (2026-10-10). Player n
 - The Library of Layers is wrecked, every saved book was left behind (S29). The party did not return to Varius.
 - DM only: the ring is the Lens's first key (I-012, I-014); the compass is out of play (T-028); Twilight's bond with Dawn lets the Engine steer the Lair to her (H-003); Varius builds a case against Alexandra (K-002); Luwei knows the party holds the Harmony Engine (T-001).
 - DM only (DM 2026-12-07): Mithbarakaz is broke and hides it; Luwei believes he prospers. He signed his mining to the GSC to fund the war, and the GSC strips the silver faster than it renews. His hoard is empty, the Ledger lies in it at the bottom of the mines; his treasury holds only the ~10M reserve for the peace, which is the aboleth's real price. Once Luwei has the Ledger, Alexandra makes the Deep Hull.
+- DM only (DM 2026-12-20): the miners are the Silver Moon's own folk, of Mithbarakaz's line by the servants' account; their labour went to the GSC with the mines, working off his debt. He knows the company is harsh and chooses not to look, lest it cut off his silver; he does not know of the Remorhaz rig (Hallarair overclaimed). He once heard a miner's complaint, sent someone to the company, and never followed up when the man vanished. T-017.
 - DM only (locked, Major Arcs.md): the Terramancer betrayal and sun-plot are surfaced in Arc 4 only.
 
 ## Unclear
